@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin: 20px 0;
+}
+
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: white;
+    background: #4f46e5;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Traffic Result</h2>
+
+    <p><b>Area:</b> {{ area }}</p>
+    <p><b>Time:</b> {{ hour }}:00</p>
+
+    <h1>{{ traffic }}</h1>
+    <p>{{ suggestion }}</p>
+
+    <a href="/form">Check Another Route</a>
+</div>
+
+</body>
+</html>

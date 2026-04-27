@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Traffic Predictor</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #f6d365, #fda085, #a18cd1, #6dd5ed);
+}
+
+/* MAIN BOX */
+.container {
+    width: 800px;
+    height: 400px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 40px;
+
+    background: linear-gradient(135deg, #8EC5FC, #E0C3FC);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+/* LEFT LOGIN CARD */
+.card {
+    width: 260px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+
+    transform: rotate(-8deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* RIGHT TEXT */
+.right {
+    color: white;
+    text-align: left;
+}
+
+.right h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.right ul {
+    list-style: none;
+    padding: 0;
+}
+
+.right li {
+    margin: 8px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT CARD -->
+    <div class="card">
+        <h3>Traffic Login</h3>
+
+        <form method="POST" action="/login">
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+        <h1>Perfect<br>Login</h1>
+
+        <ul>
+            <li>✔ Smart traffic prediction</li>
+            <li>✔ Fast route planning</li>
+            <li>✔ Easy to use</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
